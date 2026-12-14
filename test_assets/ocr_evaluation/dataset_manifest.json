@@ -1,0 +1,74 @@
+[
+  {
+    "id": "clean_english",
+    "lang": "eng",
+    "category": "clean",
+    "pdf": "C:\\Users\\Admin\\Desktop\\NB-Document Editor\\tools\\..\\test_assets\\ocr_evaluation\\clean_english.pdf",
+    "truth_file": "C:\\Users\\Admin\\Desktop\\NB-Document Editor\\tools\\..\\test_assets\\ocr_evaluation\\clean_english_truth.txt",
+    "ground_truth": "INVOICE AND BILLING STATEMENT Account Number: 4920-8812 Company: Apex Global Technologies Invoice Amount: $4,850.00 Due Date: December 15, 2026 Payment Status: Approved for Processing"
+  },
+  {
+    "id": "lowres_english",
+    "lang": "eng",
+    "category": "lowres",
+    "pdf": "C:\\Users\\Admin\\Desktop\\NB-Document Editor\\tools\\..\\test_assets\\ocr_evaluation\\lowres_english.pdf",
+    "truth_file": "C:\\Users\\Admin\\Desktop\\NB-Document Editor\\tools\\..\\test_assets\\ocr_evaluation\\lowres_english_truth.txt",
+    "ground_truth": "CONFIDENTIAL AUDIT MEMORANDUM Department: Quality Assurance Reference Code: QA-9921 Findings: All core modules verified against specifications."
+  },
+  {
+    "id": "clean_hindi",
+    "lang": "hin",
+    "category": "clean",
+    "pdf": "C:\\Users\\Admin\\Desktop\\NB-Document Editor\\tools\\..\\test_assets\\ocr_evaluation\\clean_hindi.pdf",
+    "truth_file": "C:\\Users\\Admin\\Desktop\\NB-Document Editor\\tools\\..\\test_assets\\ocr_evaluation\\clean_hindi_truth.txt",
+    "ground_truth": "भारत सरकार कर बीजक ग्राहक का नाम: अमित वर्मा सेवा विवरण: तकनीकी परामर्श एवं डेटाबेस प्रबंधन कुल देय राशि: 48500 रुपये भुगतान स्थिति: सफल"
+  },
+  {
+    "id": "lowres_hindi",
+    "lang": "hin",
+    "category": "lowres",
+    "pdf": "C:\\Users\\Admin\\Desktop\\NB-Document Editor\\tools\\..\\test_assets\\ocr_evaluation\\lowres_hindi.pdf",
+    "truth_file": "C:\\Users\\Admin\\Desktop\\NB-Document Editor\\tools\\..\\test_assets\\ocr_evaluation\\lowres_hindi_truth.txt",
+    "ground_truth": "दस्तावेज़ सत्यापन रिपोर्ट संदर्भ संख्या: 77124 कार्यालय: नई दिल्ली"
+  },
+  {
+    "id": "clean_arabic",
+    "lang": "ara",
+    "category": "clean",
+    "pdf": "C:\\Users\\Admin\\Desktop\\NB-Document Editor\\tools\\..\\test_assets\\ocr_evaluation\\clean_arabic.pdf",
+    "truth_file": "C:\\Users\\Admin\\Desktop\\NB-Document Editor\\tools\\..\\test_assets\\ocr_evaluation\\clean_arabic_truth.txt",
+    "ground_truth": "المملكة العربية السعودية فاتورة مبيعات ضريبية العميل: شركة الأمل للتجارة القيمة الإجمالية: 35000 ريال حالة الفاتورة: مسددة بالكامل"
+  },
+  {
+    "id": "lowres_arabic",
+    "lang": "ara",
+    "category": "lowres",
+    "pdf": "C:\\Users\\Admin\\Desktop\\NB-Document Editor\\tools\\..\\test_assets\\ocr_evaluation\\lowres_arabic.pdf",
+    "truth_file": "C:\\Users\\Admin\\Desktop\\NB-Document Editor\\tools\\..\\test_assets\\ocr_evaluation\\lowres_arabic_truth.txt",
+    "ground_truth": "تقرير التدقيق المالي السنوي رقم التقرير: 1048 المدينة: الرياض"
+  },
+  {
+    "id": "mixed_hindi_english",
+    "lang": "hin",
+    "category": "mixed",
+    "pdf": "C:\\Users\\Admin\\Desktop\\NB-Document Editor\\tools\\..\\test_assets\\ocr_evaluation\\mixed_hindi_english.pdf",
+    "truth_file": "C:\\Users\\Admin\\Desktop\\NB-Document Editor\\tools\\..\\test_assets\\ocr_evaluation\\mixed_hindi_english_truth.txt",
+    "ground_truth": "TAX INVOICE कर बीजक Client Name: राहुल शर्मा Invoice ID: INV-2026-881 Total Amount: 64500 INR Status: PAID"
+  },
+  {
+    "id": "mixed_arabic_english",
+    "lang": "ara",
+    "category": "mixed",
+    "pdf": "C:\\Users\\Admin\\Desktop\\NB-Document Editor\\tools\\..\\test_assets\\ocr_evaluation\\mixed_arabic_english.pdf",
+    "truth_file": "C:\\Users\\Admin\\Desktop\\NB-Document Editor\\tools\\..\\test_assets\\ocr_evaluation\\mixed_arabic_english_truth.txt",
+    "ground_truth": "OFFICIAL RECEIPT سند قبض Customer: مؤسسة النور Amount: 12500 SAR Date: 2026-11-26 Status: APPROVED"
+  },
+  {
+    "id": "rotated_90_english",
+    "lang": "eng",
+    "category": "rotated",
+    "pdf": "C:\\Users\\Admin\\Desktop\\NB-Document Editor\\tools\\..\\test_assets\\ocr_evaluation\\rotated_90_english.pdf",
+    "truth_file": "C:\\Users\\Admin\\Desktop\\NB-Document Editor\\tools\\..\\test_assets\\ocr_evaluation\\rotated_90_english_truth.txt",
+    "ground_truth": "ROTATED LEGAL NOTICE Exhibit A Section 4.1 All rights reserved across all jurisdictions."
+  }
+]

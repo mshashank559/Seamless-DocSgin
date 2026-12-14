@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+.next/
+out/
+
+# Test artifacts
+test_outputs/
+test_assets/tmp/
+
+# Env & secrets
+.env
+.env.*
+*.local
+gmail-auth-url.txt
+
+# Logs & OS junk
+*.log
+.DS_Store
+Thumbs.db
+
+# TS build info
+*.tsbuildinfo
+
+# Vibe / editor local state
+.vibe/

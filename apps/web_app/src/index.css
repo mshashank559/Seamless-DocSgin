@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* shadcn-style semantic tokens (orange/white) for the login card */
+:root {
+  --background: 30 100% 98%;
+  --foreground: 13 81% 15%;
+  --card: 0 0% 100%;
+  --card-foreground: 13 81% 15%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 13 81% 15%;
+  --primary: 25 95% 53%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 33 100% 96%;
+  --secondary-foreground: 25 95% 40%;
+  --muted: 33 100% 96%;
+  --muted-foreground: 13 30% 45%;
+  --accent: 33 100% 96%;
+  --accent-foreground: 25 95% 35%;
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 30 70% 88%;
+  --input: 30 70% 88%;
+  --ring: 25 95% 53%;
+  /* Raw vars the SplitField component reads directly (Tailwind v4 style names) */
+  --color-foreground: hsl(13 81% 15%);
+  --color-card: hsl(0 0% 100%);
+  --color-ring: hsl(25 95% 53%);
+  --color-destructive: hsl(0 84% 60%);
+  --success: hsl(142 71% 45%);
+}
+
+body {
+  margin: 0;
+  font-family: Helvetica, 'Helvetica Neue', Arial, sans-serif;
+  background-color: #fff8f3;
+  color: #431407;
+  overflow: hidden;
+  user-select: none;
+}
+
+/* Custom scrollbars for document viewport */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #fff1e6;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #fed7aa;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #fdba74;
+}

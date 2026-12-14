@@ -1,0 +1,38 @@
+%PDF-1.4
+1 0 obj <</Type /Catalog /Pages 2 0 R>> endobj
+2 0 obj <</Type /Pages /Kids [3 0 R] /Count 1>> endobj
+3 0 obj <</Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources <</Font <</F1 5 0 R>>>> >> endobj
+5 0 obj <</Type /Font /Subtype /Type1 /BaseFont /Helvetica>> endobj
+4 0 obj <</Length 1050>>
+stream
+BT
+/F1 12 Tf
+50 720 Td
+14 TL
+(AMENDED & EXECUTED SERVICE LEVEL AGREEMENT) Tj T*
+(This agreement is entered into on November 26, 2026, between the Client and the Platform Provider.) Tj T*
+(1. Scope of Document Services) Tj T*
+(The platform provides complete offline document editing for PDF and DOCX formats without third-party cloud subscriptions.) Tj T*
+(Native PDFium vector editing) Tj T*
+(OOXML DOCX bidirectional editing) Tj T*
+(Local Tesseract multilingual OCR) Tj T*
+(2. Multilingual Support Verification) Tj T*
+(हिन्दी दस्तावेज: यह अनुबंध दोनों पक्षों द्वारा विधिवत हस्ताक्षरित और मान्य है।) Tj T*
+(العقد باللغة العربية: تم الاتفاق وتوقيع هذه الاتفاقية رسمياً بين الطرفين.) Tj T*
+(Second page content after page break: Annexure A — Compliance Checklist.) Tj T*
+(AMENDMENT 1: Verified and signed in Sprint 5 by Universal Document Editor.) Tj T*
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000056 00000 n 
+0000000115 00000 n 
+0000000240 00000 n 
+0000000320 00000 n 
+trailer <</Size 6 /Root 1 0 R>>
+startxref
+390
+%%EOF

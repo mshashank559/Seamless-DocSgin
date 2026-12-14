@@ -1,0 +1,12 @@
+{
+  "name": "nb-document-editor",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix apps/web_app run dev",
+    "build": "npm --prefix apps/web_app run build",
+    "start": "npm --prefix apps/web_app run preview",
+    "test": "node tools/test_stream_text_replacement.mjs && node tools/test_web_pdf_engine.mjs && node tools/test_web_docx_engine.mjs && node tools/test_web_ocr.mjs && node tools/test_recovery_audit.mjs && node tools/test_real_pdf_rigorous.mjs && node tools/test_real_docx_corpus.mjs"
+  },
+  "description": "Lightweight browser-based document editor: upload, edit, format, sign, convert, export."
+}
